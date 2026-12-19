@@ -19,6 +19,7 @@
 #   env JOBS=1 bash scripts/install.sh         (one compile job at a time, if memory is short)
 #   env HELIB=/path bash scripts/install.sh    (NTL and HElib in another prefix, or an earlier install there)
 #   env DEPS=/path bash scripts/install.sh     (the dependencies in another folder)
+#   env GMP_PREFIX=/path bash scripts/install.sh   (a GMP outside the compiler's search paths)
 #   env ALLOW_ROOT=1 bash scripts/install.sh   (as root, on a throwaway machine such as Colab)
 #
 # Every step writes its full output to a log in $DEPS/logs. When a step fails, the script prints the end of its

@@ -82,6 +82,11 @@ def shown(path):
     return path if rel.startswith("..") else rel
 
 
+def shown_in(message):
+    """Returns a message with the paths inside the repository made relative to it."""
+    return str(message).replace(REPO + os.sep, "")
+
+
 def bits_for(N, p):
     """Returns the bit size requested for the modulus chain of a configuration.
 
@@ -438,12 +443,12 @@ def main():
     rng = random.Random(args.seed)
     for name in ("bench_nbmm", "ring_info"):
         if not os.path.exists(paths.program(name)):
-            sys.exit(f"{paths.program(name)} is missing. Run scripts/install.sh first.")
+            sys.exit(f"{shown(paths.program(name))} is missing. Run scripts/install.sh first.")
     have_hemat = os.path.exists(paths.hemat)
     have_zlw25 = os.path.exists(paths.program("zlw25_nonsquare"))
     count = not args.no_counts and os.path.exists(paths.program("libopcount.so"))
     if not have_hemat:
-        print(f"HEMat is missing ({paths.hemat}), so its column stays empty.")
+        print(f"HEMat is missing ({shown(paths.hemat)}), so its column stays empty.")
     if not count and not args.no_counts:
         print("build/libopcount.so is missing, so there are no operation counts.")
 
@@ -476,7 +481,7 @@ def main():
                         res.counts[N, p, method] = run_ours(paths, mode, N, p, ring, bits, input_dir, 1,
                                                             count=True)["counts"]
             except (RuntimeError, OSError) as e:
-                print(f"  {method:<9} failed: {e}", flush=True)
+                print(f"  {method:<9} failed: {shown_in(e)}", flush=True)
                 continue
             mean = res.add_times("main", method, N, p, ring, run["times"])
             res.latency[N, p, method] = (mean, verified)
@@ -486,7 +491,7 @@ def main():
     if have_zlw25 and 16 in args.sizes:
         # Our cubic block product in the ring and on the matrices of HEMat_nonsquare. The comparison
         # runs for N = 16 only, since HEMat_nonsquare needs m with N^3 <= phi(m), and for N = 32 its
-        # ring of degree 60480 needs more than 6 GB of memory.
+        # ring has degree 60480.
         N = 16
         print(f"N = {N}, ring and matrices of HEMat_nonsquare", flush=True)
         input_dir = paths.program(os.path.join("inputs", "zlw25"))
@@ -499,7 +504,7 @@ def main():
                 zlw["counts"] = run_zlw25(paths, N, 1, count=True)["counts"]
                 ours["counts"] = run_ours(paths, "cubic", N, p, ring, 110, input_dir, 1, count=True)["counts"]
         except (RuntimeError, OSError) as e:
-            print(f"  failed: {e}", flush=True)
+            print(f"  failed: {shown_in(e)}", flush=True)
         else:
             res.zlw25 = {"ring": ring, "p": p, "rows": []}
             for method, run in (("HEMat_nonsquare", zlw), ("Cubic", ours)):
@@ -519,7 +524,7 @@ def main():
         try:
             info = security.ring_info(paths.program("ring_info"), m1 * m2 * m3, p, bits, 2, env)
         except RuntimeError as e:
-            print(f"  ({m1}, {m2}, {m3}), p = {p}: {e}", flush=True)
+            print(f"  ({m1}, {m2}, {m3}), p = {p}: {shown_in(e)}", flush=True)
             continue
         entry = rings.setdefault((m1, m2, m3, p, round(info["log_q"])), {**info, "labels": set()})
         entry["labels"] |= labels

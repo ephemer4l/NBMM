@@ -51,7 +51,7 @@ note "Results go to results/$NAME"
 # and not into the results.
 note "Installation and test runs (scripts/install.sh)"
 if ! bash "$REPO/scripts/install.sh" 2>&1 | tee "$DEPS/logs/install.txt"; then
-  note "scripts/install.sh failed, see $DEPS/logs/install.txt. Nothing else was run."
+  note "scripts/install.sh failed, see ${DEPS#"$REPO"/}/logs/install.txt. Nothing else was run."
   exit 1
 fi
 

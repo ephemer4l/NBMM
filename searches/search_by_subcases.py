@@ -305,7 +305,7 @@ _stopping = False
 
 
 def interrupt(signum, frame):
-    """Stops the main process once. Further signals, which --stop and the inhibitor may send, are ignored."""
+    """Stops the main process once. Further signals are ignored."""
     global _stopping
     if not _stopping:
         _stopping = True
