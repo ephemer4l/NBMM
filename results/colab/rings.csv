@@ -1,0 +1,5 @@
+m1,m2,m3,p,n,log2_q,error_stdev,helib,estimator,used_by
+17,19,25,65537,5760,150.78,287.5550,133.48,133.29,Cubic N=16; Cubic N=32; HEMat N=16; HEMat N=32; Strassen N=16; Strassen N=32
+27,19,25,2147483647,6480,237.63,362.3920,87.47,92.83,Cubic N=16; Cubic N=32; HEMat N=16; HEMat N=32; Strassen N=16; Strassen N=32
+17,19,25,65537,5760,268.51,287.5550,64.07,73.42,Cubic N=64; Cubic N=128; Strassen N=64; Strassen N=128
+17,19,23,133723,6336,148.62,275.8130,151.35,149.99,Cubic N=16 (ring of HEMat_nonsquare); HEMat_nonsquare N=16

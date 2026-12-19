@@ -1,0 +1,7 @@
+build/
+deps/
+__pycache__/
+searches/brute_force_n2
+results/*
+!results/p8600/
+!results/colab/

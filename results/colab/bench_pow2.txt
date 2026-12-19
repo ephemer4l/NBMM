@@ -1,0 +1,12 @@
+m 32768 n 16384 p 65537 k 4 N 16 slots 16384 threads 1
+security_level 133.48
+bits_requested 320 bits_full_modulus 408 c 3
+capacity_fresh 296.729 capacity_before_mult 161.556 capacity_result 24.5691
+automorphisms 84 cmult 96 mult 1 keys 40
+trials 5 eval_ms_min 3217.87 eval_ms_mean_all 3355.48
+times_ms 3217.87 3258.7 3265.17 3792.7 3242.96
+mean_fastest_ms 3355.48
+verified yes wrong_entries 0 nonzero_other_slots 0
+n = 16384, log2 Q = 407.3, error width 3.20
+HElib: 133.5
+lattice estimator: 135.9

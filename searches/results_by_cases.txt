@@ -1,0 +1,117 @@
+# Results of search_by_cases.py for N = 3 and p = 2, December 12, 2026.
+# A line "case N p m c00 RESULT seconds" is the case with least readout exponent c(0,0) = c00, and a line
+# "modulus N p m NONE" says that m has no embedding. The runs come from two machines, a server with two shared
+# cores and a laptop, both with CaDiCaL 1.9.5 through PySAT. The laptop started from the cases that
+# the server had finished, m = 84 with c00 >= 7 and m = 72 with c00 >= 12. Both machines solved m = 84 with
+# c00 <= 6 and m = 72 with 2 <= c00 <= 11, with the same answers. The first run on the server also began m = 78.
+# A later run on the server did all of m = 78 and m = 90 with c00 >= 2, and search_by_subcases.py did m = 90 with c00 <= 1
+# (results_by_subcases.txt).
+#
+# ---- server
+# 2026-12-12 00:01:47 run: N=3 p=2 moduli [78, 84, 90, 72], 2 jobs, solver cadical195
+# 2026-12-12 00:01:47 start N=3 p=2 m=78 n=24: 16 cases, solver cadical195
+# 2026-12-12 00:01:47 start N=3 p=2 m=84 n=24: 16 cases, solver cadical195
+case 3 2 78 15 UNSAT 3.5
+case 3 2 84 15 UNSAT 4.0
+case 3 2 78 14 UNSAT 2.7
+case 3 2 84 14 UNSAT 4.1
+case 3 2 84 13 UNSAT 3.1
+case 3 2 78 13 UNSAT 10.5
+case 3 2 84 12 UNSAT 8.2
+case 3 2 78 12 UNSAT 5.0
+case 3 2 78 11 UNSAT 7.7
+case 3 2 84 11 UNSAT 12.3
+case 3 2 84 10 UNSAT 27.9
+case 3 2 78 10 UNSAT 32.4
+case 3 2 78 9 UNSAT 51.7
+case 3 2 84 9 UNSAT 124.3
+case 3 2 78 8 UNSAT 103.7
+case 3 2 84 8 UNSAT 69.7
+# 2026-12-12 00:06:32 run: N=3 p=2 moduli [84, 72], 2 jobs, solver cadical195
+# 2026-12-12 00:06:32 start N=3 p=2 m=84 n=24: 16 cases, solver cadical195
+# 2026-12-12 00:06:32 start N=3 p=2 m=72 n=24: 16 cases, solver cadical195
+case 3 2 72 15 UNSAT 2.2
+case 3 2 72 14 UNSAT 4.1
+case 3 2 72 13 UNSAT 29.4
+case 3 2 84 7 UNSAT 104.6
+case 3 2 72 12 UNSAT 69.7
+case 3 2 72 11 UNSAT 74.6
+case 3 2 84 6 UNSAT 120.0
+case 3 2 72 10 UNSAT 78.5
+case 3 2 72 9 UNSAT 153.2
+case 3 2 84 5 UNSAT 225.1
+case 3 2 72 8 UNSAT 195.3
+case 3 2 84 4 UNSAT 426.2
+case 3 2 72 7 UNSAT 326.7
+case 3 2 84 3 UNSAT 512.9
+case 3 2 72 6 UNSAT 520.7
+case 3 2 72 5 UNSAT 640.2
+case 3 2 84 2 UNSAT 814.5
+case 3 2 84 1 UNSAT 730.5
+case 3 2 72 4 UNSAT 845.3
+case 3 2 84 0 UNSAT 1190.6
+modulus 3 2 84 NONE 4125.1 seconds, 2026-12-12 01:15:17
+case 3 2 72 3 UNSAT 1397.8
+case 3 2 72 2 UNSAT 2071.5
+# ---- laptop: the case lines of its first run and everything after its restart
+case 3 2 72 11 UNSAT 240.3
+case 3 2 84 6 UNSAT 808.5
+case 3 2 72 10 UNSAT 730.7
+case 3 2 72 9 UNSAT 684.0
+case 3 2 84 5 UNSAT 1239.0
+case 3 2 72 8 UNSAT 867.6
+case 3 2 84 4 UNSAT 1268.7
+case 3 2 72 7 UNSAT 994.2
+case 3 2 72 6 UNSAT 1435.8
+case 3 2 84 3 UNSAT 1692.4
+# 2026-12-12 02:06:21 run: N=3 p=2 moduli [84, 72], 2 jobs, solver cadical195
+# 2026-12-12 02:06:22 start N=3 p=2 m=72 n=24: 16 cases, solver cadical195
+# 2026-12-12 02:06:22 start N=3 p=2 m=84 n=24: 16 cases, solver cadical195
+case 3 2 72 5 UNSAT 1694.3
+case 3 2 84 2 UNSAT 3418.3
+case 3 2 72 4 UNSAT 2894.0
+case 3 2 84 1 UNSAT 2509.9
+case 3 2 72 3 UNSAT 3642.2
+case 3 2 84 0 UNSAT 4241.1
+modulus 3 2 84 NONE 10171.8 seconds, 2026-12-12 04:55:53
+case 3 2 72 2 UNSAT 5597.3
+case 3 2 72 1 UNSAT 6945.2
+case 3 2 72 0 UNSAT 11515.3
+modulus 3 2 72 NONE 32290.3 seconds, 2026-12-12 11:04:31
+# 2026-12-12 11:04:32 finished: m=84: NONE, m=72: NONE
+# ---- server, a later run
+# 2026-12-12 13:35:48 run: N=3 p=2 moduli [78, 90], 2 jobs, solver cadical195
+# 2026-12-12 13:35:48 start N=3 p=2 m=78 n=24: 16 cases, solver cadical195
+# 2026-12-12 13:35:49 start N=3 p=2 m=90 n=24: 16 cases, solver cadical195
+case 3 2 78 15 UNSAT 4.1
+case 3 2 90 15 UNSAT 4.8
+case 3 2 78 14 UNSAT 2.5
+case 3 2 90 14 UNSAT 2.5
+case 3 2 90 13 UNSAT 4.9
+case 3 2 78 13 UNSAT 12.6
+case 3 2 90 12 UNSAT 11.7
+case 3 2 78 12 UNSAT 6.6
+case 3 2 78 11 UNSAT 9.1
+case 3 2 90 11 UNSAT 19.5
+case 3 2 78 10 UNSAT 25.6
+case 3 2 78 9 UNSAT 26.8
+case 3 2 90 10 UNSAT 50.1
+case 3 2 90 9 UNSAT 109.8
+case 3 2 78 8 UNSAT 116.6
+case 3 2 78 7 UNSAT 118.3
+case 3 2 90 8 UNSAT 123.4
+case 3 2 78 6 UNSAT 88.1
+case 3 2 90 7 UNSAT 177.6
+case 3 2 78 5 UNSAT 176.8
+case 3 2 90 6 UNSAT 232.6
+case 3 2 78 4 UNSAT 283.3
+case 3 2 78 3 UNSAT 270.8
+case 3 2 90 5 UNSAT 456.3
+case 3 2 78 2 UNSAT 553.4
+case 3 2 90 4 UNSAT 718.3
+case 3 2 78 1 UNSAT 847.1
+case 3 2 90 3 UNSAT 1179.4
+case 3 2 78 0 UNSAT 1041.9
+modulus 3 2 78 NONE 3584.4 seconds, 2026-12-12 14:35:32
+case 3 2 90 2 UNSAT 1388.4
+# the run was stopped here by a time limit, during m = 90 with c00 = 1

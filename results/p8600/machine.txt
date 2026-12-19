@@ -1,0 +1,5 @@
+date: 2026-12-18
+cpu: Intel(R) Core(TM)2 CPU         P8600  @ 2.40GHz
+cores: 2
+repository: 3da6663
+trials: 100

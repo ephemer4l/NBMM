@@ -1,0 +1,152 @@
+# Results of coeff_readout.py (final version), December 11 and 12, 2026, and of search_by_cases.py and search_by_subcases.py,
+# December 12, 2026
+# N, m, n = phi(m), condition, result, seconds (two shared cores, CaDiCaL 1.5.3 through PySAT 1.9)
+N=2 m= 3 n= 2  every odd p                  UNSAT     0.0
+N=2 m= 4 n= 2  every odd p                  UNSAT     0.0
+N=2 m= 5 n= 4  every odd p                  UNSAT     0.0
+N=2 m= 6 n= 2  every odd p                  UNSAT     0.0
+N=2 m= 7 n= 6  every odd p                  UNSAT     0.0
+N=2 m= 8 n= 4  every odd p                  UNSAT     0.0
+N=2 m= 9 n= 6  every odd p                  UNSAT     0.0
+N=2 m=10 n= 4  every odd p                  UNSAT     0.0
+N=2 m=12 n= 4  every odd p                  UNSAT     0.0
+N=2 m=14 n= 6  every odd p                  UNSAT     0.0
+N=2 m=16 n= 8  every odd p                  SAT       0.0
+   f = {(0, 0): 0, (0, 1): 13, (1, 0): 4, (1, 1): 1}
+   g = {(0, 0): 0, (0, 1): 2, (1, 0): 3, (1, 1): 5}
+   c = {(0, 0): 0, (0, 1): 2, (1, 0): 4, (1, 1): 6}
+N=2 m=18 n= 6  every odd p                  UNSAT     0.0
+N=3 m= 6 n= 2  every odd p                  UNSAT     0.0
+N=3 m=10 n= 4  every odd p                  UNSAT     0.0
+N=3 m=12 n= 4  every odd p                  UNSAT     0.0
+N=3 m=14 n= 6  every odd p                  UNSAT     0.0
+N=3 m=15 n= 8  every odd p                  UNSAT     0.0
+N=3 m=18 n= 6  every odd p                  UNSAT     0.0
+N=3 m=20 n= 8  every odd p                  UNSAT     0.2
+N=3 m=21 n=12  every odd p                  UNSAT     0.3
+N=3 m=22 n=10  every odd p                  UNSAT     0.4
+N=3 m=24 n= 8  every odd p                  UNSAT     0.1
+N=3 m=26 n=12  every odd p                  UNSAT     0.3
+N=3 m=28 n=12  every odd p                  UNSAT     0.4
+N=3 m=30 n= 8  every odd p                  UNSAT     0.3
+N=3 m=33 n=20  every odd p                  UNSAT     2.2
+N=3 m=34 n=16  every odd p                  UNSAT     1.0
+N=3 m=35 n=24  every odd p                  UNSAT    16.9
+N=3 m=36 n=12  every odd p                  UNSAT     1.9
+N=3 m=38 n=18  every odd p                  UNSAT     2.4
+N=3 m=39 n=24  every odd p                  UNSAT    17.3
+N=3 m=40 n=16  every odd p                  UNSAT     3.4
+N=3 m=42 n=12  every odd p                  UNSAT     1.4
+N=3 m=44 n=20  every odd p                  UNSAT     5.8
+N=3 m=45 n=24  every odd p                  UNSAT    77.2
+N=3 m=46 n=22  every odd p                  UNSAT     9.3
+N=3 m=48 n=16  every odd p                  UNSAT    31.9
+N=3 m=50 n=20  every odd p                  UNSAT    42.7
+N=3 m=52 n=24  every odd p                  UNSAT    61.5
+N=3 m=54 n=18  every odd p                  UNSAT    48.1
+N=3 m=56 n=24  every odd p                  UNSAT   158.4
+N=3 m=60 n=16  every odd p                  UNSAT    16.8
+N=3 m=64 n=32  every odd p                  SAT       1.1
+   f = {(0, 0): 0, (0, 1): 22, (0, 2): 44, (1, 0): 1, (1, 1): 23, (1, 2): 45, (2, 0): 2, (2, 1): 24, (2, 2): 46}
+   g = {(0, 0): 18, (0, 1): 21, (0, 2): 25, (1, 0): 60, (1, 1): 63, (1, 2): 3, (2, 0): 38, (2, 1): 41, (2, 2): 45}
+   c = {(0, 0): 18, (0, 1): 21, (0, 2): 25, (1, 0): 19, (1, 1): 22, (1, 2): 26, (2, 0): 20, (2, 1): 23, (2, 2): 27}
+N=3 m=66 n=20  every odd p                  UNSAT    82.6
+N=3 m=70 n=24  every odd p                  UNSAT   202.6
+N=3 m=72 n=24  every odd p                  UNSAT  2591.0
+N=3 m=78 n=24  every odd p                  UNSAT   986.9
+N=3 m=84 n=24  every odd p                  UNSAT  1369.2
+N=3 m=90 n=24  every odd p                  UNSAT  1594.7
+N=2 m= 3 n= 2  p = 2                        UNSAT     0.0
+N=2 m= 4 n= 2  p = 2                        UNSAT     0.0
+N=2 m= 5 n= 4  p = 2                        UNSAT     0.0
+N=2 m= 6 n= 2  p = 2                        UNSAT     0.0
+N=2 m= 7 n= 6  p = 2                        UNSAT     0.0
+N=2 m= 8 n= 4  p = 2                        UNSAT     0.0
+N=2 m= 9 n= 6  p = 2                        UNSAT     0.0
+N=2 m=10 n= 4  p = 2                        UNSAT     0.0
+N=2 m=12 n= 4  p = 2                        UNSAT     0.0
+N=2 m=14 n= 6  p = 2                        UNSAT     0.1
+N=2 m=18 n= 6  p = 2                        UNSAT     0.2
+N=2 m=27 n=18  p = 2, f+g depends on j      SAT       0.0
+   f = {(0, 0): 0, (0, 1): 22, (1, 0): 19, (1, 1): 5}
+   g = {(0, 0): 1, (0, 1): 26, (1, 0): 24, (1, 1): 22}
+   c = {(0, 0): 1, (0, 1): 17, (1, 0): 2, (1, 1): 0}
+N=3 m= 3 n= 2  p = 2                        UNSAT     0.0
+N=3 m= 4 n= 2  p = 2                        UNSAT     0.0
+N=3 m= 5 n= 4  p = 2                        UNSAT     0.0
+N=3 m= 7 n= 6  p = 2                        UNSAT     0.0
+N=3 m= 8 n= 4  p = 2                        UNSAT     0.0
+N=3 m= 9 n= 6  p = 2                        UNSAT     0.0
+N=3 m=11 n=10  p = 2                        UNSAT     0.1
+N=3 m=13 n=12  p = 2                        UNSAT     0.2
+N=3 m=16 n= 8  p = 2                        UNSAT     0.3
+N=3 m=17 n=16  p = 2                        UNSAT     0.5
+N=3 m=19 n=18  p = 2                        UNSAT     0.8
+N=3 m=23 n=22  p = 2                        UNSAT     5.4
+N=3 m=25 n=20  p = 2                        UNSAT    16.4
+N=3 m=27 n=18  p = 2                        UNSAT    31.2
+N=3 m=32 n=16  p = 2                        UNSAT    29.0
+# N = 3, p = 2: the 36 moduli with at least two distinct prime factors and phi(m) < 27.
+# m = 72, 78, 84 and 90 with search_by_cases.py and CaDiCaL 1.9.5 (see results_by_cases.txt), and m = 90 with c00 <= 1
+# with search_by_subcases.py and CaDiCaL 1.9.5 (see results_by_subcases.txt).
+N=3 m= 6 n= 2  p = 2                        UNSAT     0.0
+N=3 m=10 n= 4  p = 2                        UNSAT     0.0
+N=3 m=12 n= 4  p = 2                        UNSAT     0.0
+N=3 m=14 n= 6  p = 2                        UNSAT     0.0
+N=3 m=15 n= 8  p = 2                        UNSAT     0.1
+N=3 m=18 n= 6  p = 2                        UNSAT     0.0
+N=3 m=20 n= 8  p = 2                        UNSAT     0.2
+N=3 m=21 n=12  p = 2                        UNSAT     0.5
+N=3 m=22 n=10  p = 2                        UNSAT     0.4
+N=3 m=24 n= 8  p = 2                        UNSAT     0.4
+N=3 m=26 n=12  p = 2                        UNSAT     1.3
+N=3 m=28 n=12  p = 2                        UNSAT     1.8
+N=3 m=30 n= 8  p = 2                        UNSAT     0.4
+N=3 m=33 n=20  p = 2                        UNSAT    49.8
+N=3 m=34 n=16  p = 2                        UNSAT    12.3
+N=3 m=35 n=24  p = 2                        UNSAT    23.6
+N=3 m=36 n=12  p = 2                        UNSAT     8.5
+N=3 m=38 n=18  p = 2                        UNSAT    23.2
+N=3 m=39 n=24  p = 2                        UNSAT   243.6
+N=3 m=40 n=16  p = 2                        UNSAT    80.9
+N=3 m=42 n=12  p = 2                        UNSAT     5.6
+N=3 m=44 n=20  p = 2                        UNSAT   115.5
+N=3 m=45 n=24  p = 2                        UNSAT  1152.9
+N=3 m=46 n=22  p = 2                        UNSAT   244.3
+N=3 m=48 n=16  p = 2                        UNSAT   155.6
+N=3 m=50 n=20  p = 2                        UNSAT   713.2
+N=3 m=52 n=24  p = 2                        UNSAT   566.0
+N=3 m=54 n=18  p = 2                        UNSAT   673.1
+N=3 m=56 n=24  p = 2                        UNSAT  1370.3
+N=3 m=60 n=16  p = 2                        UNSAT   131.8
+N=3 m=66 n=20  p = 2                        UNSAT  1334.7
+N=3 m=70 n=24  p = 2                        UNSAT  1104.1
+N=3 m=72 n=24  p = 2, search_by_cases.py    UNSAT
+N=3 m=78 n=24  p = 2, search_by_cases.py    UNSAT
+N=3 m=84 n=24  p = 2, search_by_cases.py    UNSAT
+N=3 m=90 n=24  p = 2, search_by_cases.py and search_by_subcases.py  UNSAT
+# December 12: m = 1 and m = 2, where n = 1, for N = 2 and N = 3, every odd p and p = 2, and N = 3 and every odd p
+# for the prime powers m >= 3 with phi(m) < 27, which Theorem 2 covers, as a check of it.
+N=2 m= 1 n= 1  every odd p                  UNSAT     0.0
+N=2 m= 2 n= 1  every odd p                  UNSAT     0.0
+N=2 m= 1 n= 1  p = 2                        UNSAT     0.0
+N=2 m= 2 n= 1  p = 2                        UNSAT     0.0
+N=3 m= 1 n= 1  every odd p                  UNSAT     0.0
+N=3 m= 2 n= 1  every odd p                  UNSAT     0.0
+N=3 m= 1 n= 1  p = 2                        UNSAT     0.0
+N=3 m= 2 n= 1  p = 2                        UNSAT     0.0
+N=3 m= 3 n= 2  every odd p                  UNSAT     0.0
+N=3 m= 4 n= 2  every odd p                  UNSAT     0.0
+N=3 m= 5 n= 4  every odd p                  UNSAT     0.0
+N=3 m= 7 n= 6  every odd p                  UNSAT     0.0
+N=3 m= 8 n= 4  every odd p                  UNSAT     0.0
+N=3 m= 9 n= 6  every odd p                  UNSAT     0.0
+N=3 m=11 n=10  every odd p                  UNSAT     0.0
+N=3 m=13 n=12  every odd p                  UNSAT     0.1
+N=3 m=16 n= 8  every odd p                  UNSAT     0.0
+N=3 m=17 n=16  every odd p                  UNSAT     0.9
+N=3 m=19 n=18  every odd p                  UNSAT     2.4
+N=3 m=23 n=22  every odd p                  UNSAT     8.7
+N=3 m=25 n=20  every odd p                  UNSAT     3.0
+N=3 m=27 n=18  every odd p                  UNSAT     1.5
+N=3 m=32 n=16  every odd p                  UNSAT     1.1

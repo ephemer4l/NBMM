@@ -1,0 +1,67 @@
+# Results of search_by_subcases.py for m = 90, p = 2 and N = 3.
+# The case lines for c00 = 15 down to 2 are copied from the run of search_by_cases.py on the server on December 12
+# (results_by_cases.txt of the package), so that search_by_subcases.py only does c00 = 1 and c00 = 0.
+case 3 2 90 15 UNSAT 4.8
+case 3 2 90 14 UNSAT 2.5
+case 3 2 90 13 UNSAT 4.9
+case 3 2 90 12 UNSAT 11.7
+case 3 2 90 11 UNSAT 19.5
+case 3 2 90 10 UNSAT 50.1
+case 3 2 90 9 UNSAT 109.8
+case 3 2 90 8 UNSAT 123.4
+case 3 2 90 7 UNSAT 177.6
+case 3 2 90 6 UNSAT 232.6
+case 3 2 90 5 UNSAT 456.3
+case 3 2 90 4 UNSAT 718.3
+case 3 2 90 3 UNSAT 1179.4
+case 3 2 90 2 UNSAT 1388.4
+# 2026-12-12 15:49:25 run: N=3 p=2 moduli [90], 45 sub-cases left, 2 workers, solver cadical195
+sub 3 2 90 1 2 UNSAT 467.4
+sub 3 2 90 1 3 UNSAT 488.3
+sub 3 2 90 1 4 UNSAT 164.3
+sub 3 2 90 1 5 UNSAT 160.9
+sub 3 2 90 1 7 UNSAT 100.9
+sub 3 2 90 1 6 UNSAT 140.9
+sub 3 2 90 1 9 UNSAT 67.5
+sub 3 2 90 1 8 UNSAT 96.7
+sub 3 2 90 1 10 UNSAT 10.6
+sub 3 2 90 1 11 UNSAT 35.5
+sub 3 2 90 1 12 UNSAT 38.1
+sub 3 2 90 1 13 UNSAT 9.5
+sub 3 2 90 1 14 UNSAT 27.2
+sub 3 2 90 1 15 UNSAT 26.5
+sub 3 2 90 1 16 UNSAT 3.4
+sub 3 2 90 1 18 UNSAT 7.9
+sub 3 2 90 1 19 UNSAT 3.4
+sub 3 2 90 1 20 UNSAT 0.7
+sub 3 2 90 1 21 UNSAT 0.0
+sub 3 2 90 1 22 UNSAT 0.0
+sub 3 2 90 1 23 UNSAT 0.0
+sub 3 2 90 1 17 UNSAT 20.1
+case 3 2 90 1 UNSAT 1869.8
+sub 3 2 90 0 2 UNSAT 329.5
+sub 3 2 90 0 1 UNSAT 421.0
+sub 3 2 90 0 3 UNSAT 151.8
+sub 3 2 90 0 4 UNSAT 225.6
+sub 3 2 90 0 5 UNSAT 217.3
+sub 3 2 90 0 6 UNSAT 125.6
+sub 3 2 90 0 7 UNSAT 137.4
+sub 3 2 90 0 9 UNSAT 21.4
+sub 3 2 90 0 8 UNSAT 132.9
+sub 3 2 90 0 11 UNSAT 51.7
+sub 3 2 90 0 12 UNSAT 16.8
+sub 3 2 90 0 10 UNSAT 113.5
+sub 3 2 90 0 14 UNSAT 33.8
+sub 3 2 90 0 15 UNSAT 5.7
+sub 3 2 90 0 13 UNSAT 50.6
+sub 3 2 90 0 17 UNSAT 29.9
+sub 3 2 90 0 16 UNSAT 39.4
+sub 3 2 90 0 19 UNSAT 3.6
+sub 3 2 90 0 20 UNSAT 1.1
+sub 3 2 90 0 21 UNSAT 0.0
+sub 3 2 90 0 22 UNSAT 0.0
+sub 3 2 90 0 23 UNSAT 0.0
+sub 3 2 90 0 18 UNSAT 12.5
+case 3 2 90 0 UNSAT 2121.1
+modulus 3 2 90 NONE 8470.2 seconds of solving, finished 2026-12-12 16:22:44
+# 2026-12-12 16:22:44 finished: m = 90: no embedding

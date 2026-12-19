@@ -1,0 +1,7 @@
+01:53:10  Results go to results/20261219-0153
+01:53:10  Installation and test runs (scripts/install.sh)
+02:00:55  scripts/benchmark.py with 5 runs of each benchmark
+02:15:41  scripts/benchmark.py finished in 14 minutes
+02:15:41  bench_pow2 (Theorem 5) with 5 runs
+02:16:26  bench_pow2 finished in 0 minutes
+02:17:32  Done. The results are in results/20261219-0153

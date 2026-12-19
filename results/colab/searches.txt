@@ -1,0 +1,68 @@
+N=2 m=1 n=1 values=[1] p=odd, integer condition: UNSAT  (28 vars, 95 clauses, 0.0s)
+N=2 m=2 n=1 values=[-1, 1] p=odd, integer condition: UNSAT  (52 vars, 167 clauses, 0.0s)
+N=2 m=3 n=2 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (128 vars, 415 clauses, 0.0s)
+N=2 m=4 n=2 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (176 vars, 599 clauses, 0.0s)
+N=2 m=5 n=4 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (244 vars, 985 clauses, 0.0s)
+N=2 m=6 n=2 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (272 vars, 1063 clauses, 0.0s)
+N=2 m=7 n=6 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (356 vars, 1687 clauses, 0.0s)
+N=2 m=8 n=4 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (388 vars, 1825 clauses, 0.0s)
+N=2 m=9 n=6 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (452 vars, 2343 clauses, 0.0s)
+N=2 m=10 n=4 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (484 vars, 2545 clauses, 0.0s)
+N=2 m=12 n=4 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (580 vars, 3393 clauses, 0.0s)
+N=2 m=14 n=6 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (692 vars, 4543 clauses, 0.0s)
+N=2 m=18 n=6 values=[-1, 0, 1] p=odd, integer condition: UNSAT  (884 vars, 6879 clauses, 0.0s)
+N=2 m=1 n=1 values=[1] p=2: UNSAT  (28 vars, 95 clauses, 0.0s)
+N=2 m=2 n=1 values=[-1, 1] p=2: UNSAT  (52 vars, 167 clauses, 0.0s)
+N=2 m=3 n=2 values=[-1, 0, 1] p=2: UNSAT  (128 vars, 415 clauses, 0.0s)
+N=2 m=4 n=2 values=[-1, 0, 1] p=2: UNSAT  (176 vars, 599 clauses, 0.0s)
+N=2 m=5 n=4 values=[-1, 0, 1] p=2: UNSAT  (244 vars, 985 clauses, 0.0s)
+N=2 m=6 n=2 values=[-1, 0, 1] p=2: UNSAT  (272 vars, 1063 clauses, 0.0s)
+N=2 m=7 n=6 values=[-1, 0, 1] p=2: UNSAT  (356 vars, 1687 clauses, 0.0s)
+N=2 m=8 n=4 values=[-1, 0, 1] p=2: UNSAT  (388 vars, 1825 clauses, 0.0s)
+N=2 m=9 n=6 values=[-1, 0, 1] p=2: UNSAT  (452 vars, 2343 clauses, 0.0s)
+N=2 m=10 n=4 values=[-1, 0, 1] p=2: UNSAT  (484 vars, 2545 clauses, 0.0s)
+N=2 m=12 n=4 values=[-1, 0, 1] p=2: UNSAT  (580 vars, 3393 clauses, 0.0s)
+N=2 m=14 n=6 values=[-1, 0, 1] p=2: UNSAT  (692 vars, 4543 clauses, 0.0s)
+N=2 m=18 n=6 values=[-1, 0, 1] p=2: UNSAT  (884 vars, 6879 clauses, 0.1s)
+N=2 m=27 n=18 values=[-1, 0, 1] p=2: SAT  (1416 vars, 15328 clauses, 0.0s)
+   f = {(0, 0): 0, (0, 1): 22, (1, 0): 19, (1, 1): 5}
+   g = {(0, 0): 1, (0, 1): 26, (1, 0): 24, (1, 1): 22}
+   c = {(0, 0): 1, (0, 1): 17, (1, 0): 2, (1, 1): 0}
+N=2 m=16 n=8 values=[-1, 0, 1] p=odd, integer condition: SAT  (804 vars, 5829 clauses, 0.0s)
+   f = {(0, 0): 0, (0, 1): 13, (1, 0): 4, (1, 1): 1}
+   g = {(0, 0): 0, (0, 1): 2, (1, 0): 3, (1, 1): 5}
+   c = {(0, 0): 0, (0, 1): 2, (1, 0): 4, (1, 1): 6}
+N=3 m=64 n=32 values=[-1, 0, 1] p=odd, integer condition: SAT  (13140 vars, 378764 clauses, 1.4s)
+   f = {(0, 0): 0, (0, 1): 22, (0, 2): 44, (1, 0): 1, (1, 1): 23, (1, 2): 45, (2, 0): 2, (2, 1): 24, (2, 2): 46}
+   g = {(0, 0): 18, (0, 1): 21, (0, 2): 25, (1, 0): 60, (1, 1): 63, (1, 2): 3, (2, 0): 38, (2, 1): 41, (2, 2): 45}
+   c = {(0, 0): 18, (0, 1): 21, (0, 2): 25, (1, 0): 19, (1, 1): 22, (1, 2): 26, (2, 0): 20, (2, 1): 23, (2, 2): 27}
+m 1 n 1 mode odd p embeddings_with_f00_0 0
+m 1 n 1 mode p=2 embeddings_with_f00_0 0
+m 2 n 1 mode odd p embeddings_with_f00_0 0
+m 2 n 1 mode p=2 embeddings_with_f00_0 0
+m 3 n 2 mode odd p embeddings_with_f00_0 0
+m 3 n 2 mode p=2 embeddings_with_f00_0 0
+m 4 n 2 mode odd p embeddings_with_f00_0 0
+m 4 n 2 mode p=2 embeddings_with_f00_0 0
+m 5 n 4 mode odd p embeddings_with_f00_0 0
+m 5 n 4 mode p=2 embeddings_with_f00_0 0
+m 6 n 2 mode odd p embeddings_with_f00_0 0
+m 6 n 2 mode p=2 embeddings_with_f00_0 0
+m 7 n 6 mode odd p embeddings_with_f00_0 0
+m 7 n 6 mode p=2 embeddings_with_f00_0 0
+m 8 n 4 mode odd p embeddings_with_f00_0 0
+m 8 n 4 mode p=2 embeddings_with_f00_0 0
+m 9 n 6 mode odd p embeddings_with_f00_0 0
+m 9 n 6 mode p=2 embeddings_with_f00_0 0
+m 10 n 4 mode odd p embeddings_with_f00_0 0
+m 10 n 4 mode p=2 embeddings_with_f00_0 0
+m 12 n 4 mode odd p embeddings_with_f00_0 0
+m 12 n 4 mode p=2 embeddings_with_f00_0 0
+m 14 n 6 mode odd p embeddings_with_f00_0 0
+m 14 n 6 mode p=2 embeddings_with_f00_0 0
+m 18 n 6 mode odd p embeddings_with_f00_0 0
+m 18 n 6 mode p=2 embeddings_with_f00_0 0
+m 15 n 8 mode odd p embeddings_with_f00_0 0
+m 15 n 8 mode p=2 embeddings_with_f00_0 0
+m 16 n 8 mode odd p embeddings_with_f00_0 416
+m 16 n 8 mode p=2 embeddings_with_f00_0 49152

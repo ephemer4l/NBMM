@@ -1,0 +1,84 @@
+Writing the results to results/20261219-0153
+
+N = 16, p = 65537
+  HEMat          231.5 ms
+  Cubic          107.5 ms  verified
+  Strassen       154.0 ms  verified
+N = 16, p = 2147483647
+  HEMat          464.8 ms
+  Cubic          296.0 ms  verified
+  Strassen       215.8 ms  verified
+N = 32, p = 65537
+  HEMat         1147.9 ms
+  Cubic          657.4 ms  verified
+  Strassen       601.6 ms  verified
+N = 32, p = 2147483647
+  HEMat         2335.5 ms
+  Cubic         1080.1 ms  verified
+  Strassen      1098.4 ms  verified
+N = 64, p = 65537
+  Cubic         4527.5 ms  verified
+  Strassen      3839.2 ms  verified
+N = 128, p = 65537
+  Cubic        28299.2 ms  verified
+  Strassen     20968.3 ms  verified
+N = 16, ring and matrices of HEMat_nonsquare
+  HEMat_nonsquare      120.3 ms  verified
+  Cubic                101.1 ms  verified
+Security estimates
+
+Latency of one product of two encrypted N x N matrices on one thread, in ms (mean of all 5 runs)
+
+N    p            HEMat    Cubic  Strassen  HEMat/Cubic  HEMat/Strassen  Cubic/Strassen  Verified
+-------------------------------------------------------------------------------------------------
+16   65537        231.5    107.5     154.0         2.15            1.50            0.70       yes
+16   2147483647   464.8    296.0     215.8         1.57            2.15            1.37       yes
+32   65537       1147.9    657.4     601.6         1.75            1.91            1.09       yes
+32   2147483647  2335.5   1080.1    1098.4         2.16            2.13            0.98       yes
+64   65537            -   4527.5    3839.2            -               -            1.18       yes
+128  65537            -  28299.2   20968.3            -               -            1.35       yes
+
+
+Operations of one product, counted in HElib: Mult ciphertext-ciphertext, CMult plaintext-ciphertext,
+Aut automorphisms, Add additions, KeySw key switchings (relinearizations included)
+
+N    p           Method    Mult  CMult  Aut   Add  KeySw
+--------------------------------------------------------
+16   65537       HEMat        1      2   14    14     15
+16   65537       Cubic        1      0    5     5      6
+16   65537       Strassen     1      0    5     5      6
+16   2147483647  HEMat        1      2   15    15     16
+16   2147483647  Cubic        1      0    5     5      6
+16   2147483647  Strassen     1      0    5     5      6
+32   65537       HEMat        8      8   56    60     64
+32   65537       Cubic        8      0   20    24     28
+32   65537       Strassen     7      0   20    38     27
+32   2147483647  HEMat        8      8   60    64     68
+32   2147483647  Cubic        8      0   20    24     28
+32   2147483647  Strassen     7      0   20    38     27
+64   65537       Cubic       64      0   80   128    144
+64   65537       Strassen    49      0   80   278    129
+128  65537       Cubic      512      0  320   768    832
+128  65537       Strassen   343      0  320  1994    663
+
+
+Same input and output format: HEMat_nonsquare and our cubic block product, N = 16, both in
+the ring (m1, m2, m3) = (17, 19, 23) with p = 133723 and on the same matrices (mean of all 5 runs)
+
+Method            Latency  Mult  CMult  Aut  Add  KeySw  Verified
+-----------------------------------------------------------------
+HEMat_nonsquare  120.3 ms     1      0    5    5      6       yes
+Cubic            101.1 ms     1      0    5    5      6       yes
+
+
+Security of each ring: full modulus Q (ciphertext and special primes), dense ternary secret,
+error width 3.2 sqrt(m), with the estimates of HElib and of the lattice estimator
+
+(m1, m2, m3)           p     n  log2 Q  HElib  Estimator  Used by
+-----------------------------------------------------------------
+(17, 19, 25)       65537  5760     151  133.5      133.3  Cubic N=16, Cubic N=32, HEMat N=16, HEMat N=32, Strassen N=16, Strassen N=32
+(27, 19, 25)  2147483647  6480     238   87.5       92.8  Cubic N=16, Cubic N=32, HEMat N=16, HEMat N=32, Strassen N=16, Strassen N=32
+(17, 19, 25)       65537  5760     269   64.1       73.4  Cubic N=64, Cubic N=128, Strassen N=64, Strassen N=128
+(17, 19, 23)      133723  6336     149  151.3      150.0  Cubic N=16 (ring of HEMat_nonsquare), HEMat_nonsquare N=16
+
+Finished in 15 minutes. The results are in results/20261219-0153
